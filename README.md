@@ -22,19 +22,18 @@
 
 ### OSI Model & TCP/IP
 
-- [ ] Understand the 7 layers of OSI Model
-- [ ] Learn TCP/IP 4-layer model
-- [ ] Difference between OSI and TCP/IP models
+- [x] Learn TCP/IP 4-layer model
+- [x] Difference between OSI and TCP/IP models
 - [ ] Data encapsulation and de-encapsulation
 - [ ] Layer responsibilities and protocols at each layer
 
 ### IP Addressing
 
-- [ ] IPv4 addressing and structure
-- [ ] IPv6 basics and why it matters
-- [ ] Public vs Private IP addresses
-- [ ] IP address classes (A, B, C, D, E)
-- [ ] Reserved IP ranges (127.0.0.1, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16)
+- [x] IPv4 addressing and structure
+- [x] IPv6 basics and why it matters
+- [x] Public vs Private IP addresses
+- [x] IP address classes (A, B, C, D, E)
+- [x] Reserved IP ranges (127.0.0.1, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16)
 - [ ] Loopback and localhost concepts
 
 ### Subnetting & CIDR
